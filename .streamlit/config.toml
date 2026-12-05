@@ -1,0 +1,17 @@
+[theme]
+base = "dark"
+primaryColor = "#2563eb"
+backgroundColor = "#0b1220"
+secondaryBackgroundColor = "#000000"
+textColor = "#e6edf7"
+font = "sans serif"
+
+[server]
+# Keep in sync with CIEL_MAX_UPLOAD_MB in .env (value is in MB).
+maxUploadSize = 10
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
