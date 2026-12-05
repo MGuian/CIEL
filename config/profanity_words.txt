@@ -1,0 +1,33 @@
+# Profanity list used by tools/profanity_filter.py
+# One entry per line. Lines starting with "#" are comments.
+#   word    -> matches that whole word (plus simple endings like -s, -ed, -ing)
+#   *stem   -> matches anywhere inside a word (use only for long, unambiguous stems)
+# Add or remove entries freely to fit your community.
+
+*fuck
+*motherfuck
+*putangina
+*tangina
+shit
+shitty
+bullshit
+bitch
+bitches
+bastard
+asshole
+dickhead
+cunt
+slut
+whore
+dumbass
+jackass
+piss
+fck
+fuk
+fvck
+gago
+bobo
+ulol
+tarantado
+pakyu
+puta
